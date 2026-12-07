@@ -42,7 +42,7 @@
 	url = https://github.com/jiangcuo/proxmox-widget-toolkit
 [submodule "packages/pve-http-server/pve-http-server"]
 	path = packages/pve-http-server/pve-http-server
-	url = https://git.proxmox.com/git/pve-http-server
+	url = https://github.com/jiangcuo/pve-http-server
 [submodule "packages/pve-docs/pve-docs"]
 	path = packages/pve-docs/pve-docs
 	url = https://github.com/jiangcuo/pve-docs
